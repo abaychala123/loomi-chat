@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b35">
+
+  <title>Admin Dashboard | LOOMII CHAT</title>
+
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body class="admin-page">
+
+  <div class="admin-layout">
+
+    <!-- ADMIN SIDEBAR -->
+    <aside class="admin-sidebar">
+
+      <a href="/index.html" class="brand">
+        <span class="brand-icon">L</span>
+        <span>LOOMII CHAT</span>
+      </a>
+
+      <div class="admin-profile">
+        <div class="avatar admin-avatar">A</div>
+
+        <div>
+          <h3 id="adminName">Administrator</h3>
+          <span>System Admin</span>
+        </div>
+      </div>
+
+      <nav class="admin-nav">
+        <a href="#dashboard" class="active">▦ Dashboard</a>
+        <a href="#users">♙ Manage Users</a>
+        <a href="#activity">◷ Activity</a>
+      </nav>
+
+      <button
+        id="adminLogoutBtn"
+        class="logout-btn"
+        type="button">
+        Logout
+      </button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="admin-main">
+
+      <!-- HEADER -->
+      <header class="admin-header">
+
+        <div>
+          <h1>Admin Dashboard</h1>
+          <p>Manage and monitor LOOMII CHAT.</p>
+        </div>
+
+        <div class="admin-header-actions">
+
+          <span class="admin-role-label">
+            Administrator
+          </span>
+
+          <!-- PWA INSTALL BUTTON -->
+          <button
+            id="installAppBtn"
+            type="button"
+            onclick="installLOOMII()"
+            style="display: none;">
+            <span>⬇</span> Install LOOMII CHAT
+          </button>
+
+        </div>
+
+      </header>
+
+
+      <!-- DASHBOARD STATISTICS -->
+      <section id="dashboard" class="admin-section">
+
+        <h2>Overview</h2>
+
+        <div class="stats-grid">
+
+          <article class="stat-card">
+            <span>Total Users</span>
+            <strong id="totalUsers">0</strong>
+          </article>
+
+          <article class="stat-card">
+            <span>Students</span>
+            <strong id="totalStudents">0</strong>
+          </article>
+
+          <article class="stat-card">
+            <span>Administrators</span>
+            <strong id="totalAdmins">0</strong>
+          </article>
+
+          <article class="stat-card">
+            <span>Active Users</span>
+            <strong id="activeUsers">0</strong>
+          </article>
+
+          <article class="stat-card">
+            <span>Suspended Users</span>
+            <strong id="suspendedUsers">0</strong>
+          </article>
+
+          <article class="stat-card">
+            <span>Total Messages</span>
+            <strong id="totalMessages">0</strong>
+          </article>
+
+          <article class="stat-card">
+            <span>Groups</span>
+            <strong id="totalGroups">0</strong>
+          </article>
+
+          <article class="stat-card">
+            <span>Channels</span>
+            <strong id="totalChannels">0</strong>
+          </article>
+
+        </div>
+
+      </section>
+
+
+      <!-- USER MANAGEMENT -->
+      <section id="users" class="admin-section">
+
+        <div class="section-heading">
+
+          <div>
+            <h2>User Management</h2>
+            <p>View, search, activate, and suspend accounts.</p>
+          </div>
+
+        </div>
+
+        <div
+          id="adminMessage"
+          class="form-message"
+          role="alert">
+        </div>
+
+
+        <!-- SEARCH AND FILTER -->
+        <div class="admin-toolbar">
+
+          <input
+            type="search"
+            id="adminUserSearch"
+            placeholder="Search by name, username or email..."
+          >
+
+          <select id="userStatusFilter">
+
+            <option value="">All statuses</option>
+            <option value="active">Active</option>
+            <option value="suspended">Suspended</option>
+
+          </select>
+
+        </div>
+
+
+        <!-- USERS TABLE -->
+        <div class="table-container">
+
+          <table class="admin-table">
+
+            <thead>
+              <tr>
+                <th>User</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Joined</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+
+            <tbody id="adminUsersTable">
+
+              <tr>
+                <td colspan="6">Loading users...</td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+
+        <!-- PAGINATION -->
+        <div class="pagination">
+
+          <button
+            id="previousPageBtn"
+            type="button"
+            disabled>
+            Previous
+          </button>
+
+          <span id="pageInfo">Page 1</span>
+
+          <button
+            id="nextPageBtn"
+            type="button">
+            Next
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <!-- SYSTEM ACTIVITY -->
+      <section id="activity" class="admin-section">
+
+        <h2>System Activity</h2>
+
+        <div class="activity-placeholder">
+
+          <p>
+            System activity information will be displayed here.
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- FOOTER -->
+      <footer class="admin-footer">
+
+        © <span id="currentYear"></span>
+        LOOMII CHAT Administration
+
+      </footer>
+
+    </main>
+
+  </div>
+
+
+  <!-- JAVASCRIPT FILES -->
+  <script src="/js/auth.js"></script>
+  <script src="/js/admin.js"></script>
+  <script src="/js/pwa.js"></script>
+
+  <script>
+    // Automatically display current year.
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>

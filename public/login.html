@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b35">
+
+  <title>Login | LOOMII CHAT</title>
+
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body class="auth-page">
+
+  <header class="auth-header">
+    <a href="/index.html" class="brand">
+      <span class="brand-icon">L</span>
+      <span>LOOMII CHAT</span>
+    </a>
+
+    <a href="/register.html" class="text-link">Create account</a>
+  </header>
+
+  <main class="auth-container">
+    <section class="auth-card">
+
+      <div class="auth-logo">L</div>
+
+      <h1>Welcome back!</h1>
+      <p class="auth-subtitle">
+        Sign in to continue your conversations.
+      </p>
+
+      <div id="formMessage" class="form-message" role="alert"></div>
+
+      <form id="loginForm">
+
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+            required
+          >
+        </div>
+
+        <button type="submit" id="loginBtn" class="btn btn-primary">
+          Sign In
+        </button>
+
+      </form>
+
+      <p class="auth-footer">
+        Don't have an account?
+        <a href="/register.html">Create one</a>
+      </p>
+
+      <a href="/index.html" class="back-home">← Back to home</a>
+
+    </section>
+  </main>
+
+  <script src="/js/login.js"></script>
+  <script src="/js/pwa.js"></script>
+
+</body>
+</html>

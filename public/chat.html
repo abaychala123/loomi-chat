@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b35">
+
+  <title>Chats | LOOMII CHAT</title>
+
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body class="chat-page">
+
+  <div class="chat-layout">
+
+    <!-- Sidebar -->
+    <aside class="chat-sidebar">
+
+      <div class="sidebar-header">
+        <a href="/index.html" class="brand">
+          <span class="brand-icon">L</span>
+          <span>LOOMII CHAT</span>
+        </a>
+
+        <button class="icon-btn" id="menuBtn" type="button" aria-label="Menu">
+          ☰
+        </button>
+      </div>
+
+      <!-- Current user -->
+      <div class="current-user">
+        <div class="avatar" id="currentUserAvatar">U</div>
+
+        <div class="current-user-info">
+          <h3 id="currentUserName">Loading...</h3>
+          <span id="currentUserStatus">Online</span>
+        </div>
+
+        <button id="logoutBtn" class="logout-btn" type="button">
+          Logout
+        </button>
+      </div>
+
+      <!-- Search -->
+      <div class="search-box">
+        <input
+          type="search"
+          id="userSearch"
+          placeholder="Search people..."
+          autocomplete="off"
+        >
+      </div>
+
+      <div id="searchResults" class="search-results"></div>
+
+      <!-- Conversation list -->
+      <div class="conversation-heading">
+        <h2>Messages</h2>
+        <button id="newChatBtn" class="icon-btn" type="button"
+          aria-label="New chat">＋</button>
+      </div>
+
+      <div id="conversationList" class="conversation-list">
+        <div class="empty-state">
+          <p>Your conversations will appear here.</p>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- Main chat -->
+    <main class="chat-main">
+
+      <header class="chat-header">
+
+        <div class="chat-contact">
+          <div class="avatar" id="chatContactAvatar">L</div>
+
+          <div>
+            <h2 id="chatContactName">LOOMII CHAT</h2>
+            <span id="chatContactStatus">
+              Select a conversation
+            </span>
+          </div>
+        </div>
+
+        <div class="chat-actions">
+          <button id="voiceCallBtn" class="icon-btn" type="button"
+            aria-label="Voice call" disabled>☎</button>
+
+          <button id="videoCallBtn" class="icon-btn" type="button"
+            aria-label="Video call" disabled>▣</button>
+
+          <button id="chatMoreBtn" class="icon-btn" type="button"
+            aria-label="More options">⋮</button>
+        </div>
+
+      </header>
+
+      <!-- Messages -->
+      <section id="messagesContainer" class="messages-container">
+
+        <div class="welcome-chat">
+          <div class="welcome-logo">L</div>
+          <h2>Welcome to LOOMII CHAT</h2>
+
+          <p>
+            Select a conversation to start communicating.
+          </p>
+        </div>
+
+      </section>
+
+      <!-- Message form -->
+      <form id="messageForm" class="message-form">
+
+        <button
+          type="button"
+          id="attachBtn"
+          class="icon-btn"
+          aria-label="Attach file"
+          disabled
+        >＋</button>
+
+        <input
+          type="file"
+          id="fileInput"
+          hidden
+          accept="image/*,video/*,audio/*,.pdf,.doc,.docx,.txt"
+        >
+
+        <input
+          type="text"
+          id="messageInput"
+          placeholder="Write a message..."
+          autocomplete="off"
+          maxlength="5000"
+          disabled
+        >
+
+        <button
+          type="submit"
+          id="sendMessageBtn"
+          class="send-btn"
+          disabled
+        >
+          Send
+        </button>
+
+      </form>
+
+      <div id="chatMessageStatus" class="chat-message-status"
+        aria-live="polite"></div>
+
+    </main>
+
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/chat.js"></script>
+  <script src="/js/pwa.js"></script>
+
+</body>
+</html>

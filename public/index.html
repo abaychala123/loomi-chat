@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LOOMII CHAT | Connect Freely</title>
+
+  <meta name="description"
+    content="LOOMII CHAT - Connect, communicate and share with friends.">
+
+  <meta name="theme-color" content="#101b35">
+
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <a href="/" class="brand">
+      <span class="brand-icon">L</span>
+      <span>LOOMII <strong>CHAT</strong></span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#features">Features</a>
+      <a href="/login.html">Login</a>
+      <a href="/register.html" class="btn btn-primary">Get Started</a>
+    </nav>
+
+    <button
+      id="installAppBtn"
+      class="btn btn-outline install-app-btn"
+      type="button"
+      hidden>
+      Install App
+    </button>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+
+        <span class="eyebrow">
+          YOUR WORLD. YOUR PEOPLE. YOUR CHAT.
+        </span>
+
+        <h1>
+          Connect with people.
+          <span>Share every moment.</span>
+        </h1>
+
+        <p>
+          Welcome to LOOMII CHAT. A modern communication
+          platform where you can message friends, share
+          media, create groups and stay connected.
+        </p>
+
+        <div class="hero-actions">
+          <a href="/register.html" class="btn btn-primary">
+            Create Account
+          </a>
+
+          <a href="/login.html" class="btn btn-outline">
+            Sign In
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span class="status-dot"></span>
+          Connect anywhere, anytime.
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+        <div class="preview-card">
+          <div class="preview-header">
+            <div class="preview-avatar">L</div>
+
+            <div>
+              <strong>LOOMII CHAT</strong>
+              <small>Online communication</small>
+            </div>
+
+            <span class="online-indicator"></span>
+          </div>
+
+          <div class="preview-messages">
+            <div class="message received">
+              Hey! Welcome to LOOMII CHAT.
+            </div>
+
+            <div class="message sent">
+              Thank you! Let's connect.
+            </div>
+
+            <div class="message received">
+              Share your moments and stay connected!
+            </div>
+          </div>
+
+          <div class="preview-input">
+            <span>Write a message...</span>
+            <span class="send-icon">➤</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features-section">
+
+      <div class="section-heading">
+        <span class="eyebrow">WHAT YOU CAN DO</span>
+        <h2>Everything in one place</h2>
+        <p>
+          Communication tools designed to bring people together.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+
+        <article class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h3>Private Messaging</h3>
+          <p>
+            Communicate privately with other registered users.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">👥</div>
+          <h3>Groups</h3>
+          <p>
+            Create groups and communicate with multiple people.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📢</div>
+          <h3>Channels</h3>
+          <p>
+            Follow channels and receive shared updates.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📸</div>
+          <h3>Stories</h3>
+          <p>
+            Share moments with friends through stories.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🎥</div>
+          <h3>Audio and Video</h3>
+          <p>
+            Share media and communicate through calls as
+            these features become available.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>Installable App</h3>
+          <p>
+            Install LOOMII CHAT on supported phones and
+            desktop devices.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2>Ready to connect?</h2>
+
+      <p>
+        Create your LOOMII CHAT account and join the community.
+      </p>
+
+      <a href="/register.html" class="btn btn-primary">
+        Join LOOMII CHAT
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="/" class="brand">
+      <span class="brand-icon">L</span>
+      <span>LOOMII <strong>CHAT</strong></span>
+    </a>
+
+    <p>© <span id="currentYear"></span> LOOMII CHAT. All rights reserved.</p>
+
+    <p>Connect. Communicate. Share.</p>
+  </footer>
+
+  <script>
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+  </script>
+
+  <script src="/js/pwa.js"></script>
+
+</body>
+</html>
